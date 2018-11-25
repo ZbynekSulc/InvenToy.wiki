@@ -3,3 +3,6 @@
 
 ## Modelovací nástroj
 [http://www.openscad.org/](OpenSCad)
+
+## Diskuze a Galerie fotek na Facebooku
+[https://www.facebook.com/groups/361309901103595/](Facebook)
